@@ -43,3 +43,19 @@ bright_green = "#a4d48c"
 bright_cyan = "#92cdbd"
 bright_blue = "#85bccb"
 bright_magenta = "#c99cc2"
+
+# App icons drawn by Omarchy (Papercraft, Arcade): the lit fern for the mark,
+# fading toward the pale mist, with rain teal for handles, cursors and keys.
+# The neutrals are the undergrowth surfaces and mist, so every icon sits in
+# the same palette as the shell and terminals.
+icon_main = "#9ecc78"
+icon_main_end = "#b7d99a"
+icon_mark = "#6fb0a0"
+icon_paper = "#f1f7ea"
+icon_body = "#08120b"
+icon_edge = "#647a68"
+icon_ink = "#9db29f"
+icon_shadow = "#030906"
+icon_contrast = "#030906"
+icon_red = "#c46a78"
+icon_orange = "#c58b5a"

@@ -34,7 +34,12 @@ omarchy theme remove rainfern
 - Frosted shell surfaces: the bar, popups, menus, launcher, notifications and
   polkit card are translucent, so Hyprland blurs the wallpaper through them.
 - Terminals at 65% opacity with compositor blur.
-- Yaru-sage icons, matching btop and Chromium colours.
+- Matching btop and Chromium colours.
+- App icons drawn in the Rainfern palette: Omarchy's Papercraft (the default)
+  and Arcade icon sets take their colours from `colors.toml`, so the dock and
+  launcher icons follow the theme's lit fern, rain teal and undergrowth
+  shades automatically. Pick one with `omarchy icons set Papercraft` (or
+  `Arcade`); `omarchy icons set Original` brings back each app's own icon.
 
 The lock screen stays almost opaque on purpose, so a locked session does not
 show the windows behind it.
