@@ -75,6 +75,27 @@ The wallpaper is *Fern with water drops* by **snowarc**, downloaded from
 **not** covered by this theme's MIT license. If you are the author and would
 like it removed, open an issue.
 
+### Animated loops
+
+Three wallpapers also come with a subtle, seamless animated loop for Omarchy's
+OWE background engine:
+
+| Still | Loop |
+| --- | --- |
+| `backgrounds/01-rainfern.png` | `backgrounds/loops/01-rainfern.mp4` |
+| `backgrounds/rainfern 5.jpg` | `backgrounds/loops/rainfern 5.mp4` |
+| `backgrounds/rainfern 7.jpg` | `backgrounds/loops/rainfern 7.mp4` |
+
+Each loop is an 8 second, 24 fps H.264 video without audio. Soft rain falls,
+mist drifts, droplets catch the light and the leaves sway very gently over the
+original still. OWE picks the loop up automatically when its matching still is
+selected, and the lock screen keeps showing the still. Without OWE, or for the
+other wallpapers, the still is shown as usual.
+
+The loops are procedural animations of the existing stills, not new
+photographs. The stills remain the property of their authors and are not
+covered by this theme's MIT license.
+
 ## License
 
 [MIT](LICENSE) © 2026 wicky14
